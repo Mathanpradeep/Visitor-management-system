@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Visitor Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation Bar -->
+    <header>
+        <h1>Campus Visitor Management</h1>
+        <p>Simple Web Technology Project</p>
+    </header>
+
+    <div class="container">
+        <!-- Notification Alert Box -->
+        <div id="alertBox" class="alert hidden"></div>
+
+        <!-- Section 1: Visitor Registration Form -->
+        <div class="card">
+            <h2>Register New Visitor</h2>
+            <form id="visitorForm">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="name">Visitor Name *</label>
+                        <input type="text" id="name" placeholder="e.g. John Doe" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" placeholder="e.g. 9876543210" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="personToVisit">Person / Department to Visit *</label>
+                        <input type="text" id="personToVisit" placeholder="e.g. Dr. Smith (CS Dept)" required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="purpose">Purpose of Visit *</label>
+                        <textarea id="purpose" rows="2" placeholder="e.g. Meeting regarding project admission" required></textarea>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Check-In Visitor</button>
+            </form>
+        </div>
+
+        <!-- Section 2: Visitor Records & Search -->
+        <div class="card">
+            <div class="card-header">
+                <h2>Visitor Logs</h2>
+                <!-- Search Box -->
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search by name or phone number...">
+                </div>
+            </div>
+
+            <!-- Visitor Logs Table -->
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Phone</th>
+                            <th>Purpose</th>
+                            <th>Person to Visit</th>
+                            <th>Check-In Time</th>
+                            <th>Check-Out Time</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="visitorTableBody">
+                        <!-- Visitor rows will be populated dynamically via JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
